@@ -7,7 +7,7 @@ Deterministic: the same bytes on every run.
 """
 import os
 
-LINE = "Bitcoin closes next week at $58,400 — the -$716M ETF sellers return Monday to buy back the $41,679 low they made, and the AI agents that sold it to them bill the round trip as 'alpha'."
+LINE = "Next week the AI agents that sold Bitcoin in the -$716M ETF flush at $41,679 rebuy at $61,000, rebrand the round trip as 'liquidity provision,' and charge their owners a performance fee."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
